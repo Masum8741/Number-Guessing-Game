@@ -1,0 +1,115 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-slate-900 flex items-center justify-center min-h-screen">
+
+  <div class="container">
+
+    <!-- Box 1 -->
+    <div class="box1 bg-white w-[90%] max-w-md p-8 rounded-2xl shadow-2xl text-center space-y-6">
+
+      <h1 class="firstHeading text-3xl font-bold text-slate-800">
+        Welcome to Number Guessing Game
+      </h1>
+
+      <input
+        type="text"
+        placeholder="Please Enter Your Name"
+        class="firstInput w-full border-2 border-slate-300 p-3 rounded-lg outline-none focus:border-blue-500"
+      >
+
+      <p class="firstError text-red-500"></p>
+
+      <button
+        class="firstBtn w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 duration-300">
+        Submit
+      </button>
+
+    </div>
+
+    <!-- Box 2 -->
+    <div class="box2 hidden bg-white w-[90%] max-w-md p-8 rounded-2xl shadow-2xl text-center space-y-6">
+
+      <h1 class="secondHeading text-3xl font-bold text-slate-800">
+        Welcome to Number Guessing Game
+      </h1>
+
+      <input
+        type="number"
+        placeholder="Please Enter Your Number"
+        class="secondInput w-full border-2 border-slate-300 p-3 rounded-lg outline-none focus:border-blue-500"
+      >
+
+      <p class="secondError text-red-500"></p>
+
+      <button
+        class="secondBtn w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 duration-300">
+        Submit
+      </button>
+
+    </div>
+
+    <!-- Box 3 -->
+    <div class="box3 hidden bg-white w-[90%] max-w-md p-8 rounded-2xl shadow-2xl text-center space-y-6">
+
+      <h1 class="thirdHeading text-3xl font-bold text-slate-800">
+        Welcome to Number Guessing Game
+      </h1>
+
+      <input
+        type="text"
+        placeholder="Please Enter Your Name"
+        class="thirdInput w-full border-2 border-slate-300 p-3 rounded-lg outline-none focus:border-purple-500"
+      >
+
+      <p class="thirdError text-red-500"></p>
+
+      <button
+        class="thirdBtn w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 duration-300">
+        Submit
+      </button>
+
+    </div>
+
+    <!-- Box 4 -->
+    <div class="box4 hidden bg-white w-[90%] max-w-md p-8 rounded-2xl shadow-2xl text-center space-y-6">
+
+      <h1 class="fourthHeading text-3xl font-bold text-slate-800">
+        Welcome to Number Guessing Game
+      </h1>
+
+      <input
+        type="number"
+        placeholder="Please Enter Your Number"
+        class="fourthInput w-full border-2 border-slate-300 p-3 rounded-lg outline-none focus:border-red-500"
+      >
+
+      <p class="chances text-xl font-bold text-red-500">Chance Remaining 5</p>
+
+      <button
+        class="fourthBtn w-full bg-red-600 text-white py-3 rounded-lg font-semibold hover:bg-red-700 duration-300">
+        Submit
+      </button>
+
+    </div>
+
+    <!-- Winner -->
+    <div class="winner hidden">
+      <img src="/src/winner.gif" alt="">
+    </div>
+
+    <!-- Loser -->
+    <div class="looser hidden">
+      <img src="/src/looser.gif" alt="">
+    </div>
+
+  </div>
+
+  <script src="/src/script.js"></script>
+
+</body>
+</html>
